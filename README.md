@@ -4,7 +4,7 @@
 
 <p align="center">
 <a href="https://github.com/belkinGarcia"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://github.com/minvosoftware"><img src="https://img.shields.io/badge/MINVO-00FE9B?style=for-the-badge" alt="Minvo"></a>
+<a href="https://github.com/minvosoftware"><img src="https://img.shields.io/badge/MINVO-33FFAF?style=for-the-badge" alt="Minvo"></a>
 <a href="https://radonl4d2.vercel.app"><img src="https://img.shields.io/badge/RADON-F5C211?style=for-the-badge" alt="Radon"></a>
 </p>
 
