@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" alt="Logo de mi empresa de desarrollo" width="100%"></p>
+<p align="center"><img src="banner.svg" alt="Logo de Minvo" width="100%"></p>
 
 ---
 
@@ -9,7 +9,7 @@
 
 <h1 align="center">Hola 👋, &lt; devs /&gt;</h1>
 
-<p align="center">Soy Belkin Garcia. Estoy creando <a href="https://radonl4d2.vercel.app">Radon</a>, una plataforma de torneos de Left 4 Dead 2 con marcador en vivo, estadísticas y un plugin propio para el servidor de juego. Trabajo sobre todo con TypeScript, en web y backend.</p>
+<p align="center">Soy Belkin Garcia y tengo una empresa de desarrollo, <b>Minvo</b>. Estoy creando <a href="https://radonl4d2.vercel.app">Radon</a>, una plataforma de torneos de Left 4 Dead 2 con marcador en vivo, estadísticas y un plugin propio para el servidor de juego. Trabajo sobre todo con TypeScript, en web y backend.</p>
 
 <h2 align="center">Tecnologías</h2>
 
