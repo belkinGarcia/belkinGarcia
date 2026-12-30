@@ -8,7 +8,7 @@
 <a href="https://radonl4d2.vercel.app"><img src="https://img.shields.io/badge/RADON-F5C211?style=for-the-badge" alt="Radon"></a>
 </p>
 
-<h1 align="center">Hola 👋, &lt;</h1>
+<h1 align="center">Hola 👋</h1>
 
 <p align="center">Soy Belkin Garcia y tengo una empresa de desarrollo, <a href="https://github.com/minvosoftware"><b>Minvo</b></a>. Estoy creando <a href="https://radonl4d2.vercel.app">Radon</a>, una plataforma de torneos de Left 4 Dead 2 con marcador en vivo, estadísticas y un plugin propio para el servidor de juego. Trabajo sobre todo con TypeScript, en web y backend.</p>
 
